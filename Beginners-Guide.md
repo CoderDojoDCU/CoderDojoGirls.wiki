@@ -10,6 +10,7 @@ We'd like you to follow these steps (and don't be afraid to call over a mentor f
 **Windows**
 * Download Notepad++ [http://notepad-plus-plus.org/download](http://notepad-plus-plus.org/download)
 * Download Google Chrome browser if its not already installed. You can use Firefox if you prefer.
+
 **Apple Mac**
 * Download TextWrangler [http://www.barebones.com/products/textwrangler/download.html](http://www.barebones.com/products/textwrangler/download.html)
 * Download Google Chrome browser if its not already installed. 
